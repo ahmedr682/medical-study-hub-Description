@@ -66,7 +66,7 @@ button.choice{display:block;width:100%;text-align:left;border:1px solid var(--li
 </section>
 <script>
 const tabs=[...document.querySelectorAll('.tab')],sections=[...document.querySelectorAll('section')];let visited=new Set(['idm']);
-tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===b));sections.forEach(s=>s.classList.toggle('active',s.id===b.dataset.target));visited.add(b.dataset.target);document.getElementById('progress').style.width=(visited.size/6*100)+'%';document.getElementById('progressText').textContent=visited.size+' / 6 sections reviewed';}));
+tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===b));sections.forEach(s=>s.classList.toggle('active',s.id===b.dataset.target));if(['idm','approach','rds','ttn','mas','cdh'].includes(b.dataset.target))visited.add(b.dataset.target);document.getElementById('progress').style.width=(visited.size/6*100)+'%';document.getElementById('progressText').textContent=visited.size+' / 6 sections reviewed';}));
 const cards=[
 ['What is the key fetal hormonal response to maternal hyperglycemia?','Fetal hyperinsulinemia.'],
 ['Why does an IDM develop hypoglycemia after birth?','Placental glucose supply stops suddenly while fetal/neonatal insulin remains high.'],
