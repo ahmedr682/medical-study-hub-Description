@@ -101,7 +101,7 @@ button{cursor:pointer}
  headings.forEach((heading,i)=>{
    if(!heading.id)heading.id='lecture-section-'+(i+1);
    const link=document.createElement('a');link.href='#'+heading.id;
-   link.textContent=heading.textContent.replace(/\\s+/g,' ').trim();
+   link.textContent=heading.textContent.replace(/\s+/g,' ').trim();
    link.addEventListener('click',e=>{e.preventDefault();heading.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#'+heading.id);});
    nav.appendChild(link);
  });
