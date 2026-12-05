@@ -41,7 +41,31 @@ input,textarea,select{background:#fff!important;color:#2C221E!important;border:1
 footer{color:#665A52!important;border-color:#D9CEBE!important}
 img{max-width:100%;height:auto}
 </style>
-</head><body>
+<style id="lecture-navigation-and-ivory-finish">
+:root{color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:105px}
+body{background:#FAF5EB!important;color:#2C221E!important}
+header{background:#fff!important;color:#2C221E!important;border:1px solid #D9CEBE!important;border-radius:18px 0 18px 0!important;box-shadow:0 5px 18px rgba(74,55,35,.035)}
+header h1{color:#2C221E!important}
+h2{color:#2A6F62!important;scroll-margin-top:110px}
+h3{color:#8B512E!important}
+p,li,td,th,label,small{color:#4D423B}
+.callout{background:#FBF8F1!important;color:#2C221E!important;border-left:4px solid #E9CD92!important;border-radius:12px}
+.card,.panel,details,.q,.flashcard,.flash,.result{background:#fff!important;color:#2C221E!important;border-color:#D9CEBE!important}
+summary{color:#2A6F62!important}
+.tag,.pill{background:#F4ECE0!important;color:#8B512E!important;border:1px solid #E5D6BD!important}
+table{background:#fff!important;border-color:#D9CEBE!important}
+th{background:#E7F0EC!important;color:#24574F!important}
+td{background:#fff!important;color:#2C221E!important}
+tr:nth-child(even) td{background:#FBF8F1!important}
+button{cursor:pointer}
+.q label{color:#4D423B!important}
+.quick-nav{position:sticky;top:5px;z-index:50;display:flex;align-items:center;gap:8px;max-width:1100px;margin:0 auto 20px;padding:10px 12px;background:rgba(250,245,235,.96);border:1px solid #D9CEBE;border-radius:16px;box-shadow:0 5px 18px rgba(74,55,35,.08);overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;backdrop-filter:blur(8px)}
+.quick-nav-label{flex:0 0 auto;color:#8B512E;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:0 5px}
+.quick-nav a{flex:0 0 auto;display:inline-flex;align-items:center;min-height:36px;padding:7px 13px;border:1px solid #D9CEBE;border-radius:999px;background:#fff;color:#2C221E!important;text-decoration:none;font-size:12px;font-weight:750;white-space:nowrap;transition:background .15s,border-color .15s}
+.quick-nav a:hover,.quick-nav a:focus-visible,.quick-nav a.active{background:#2A6F62;color:#fff!important;border-color:#2A6F62;outline:none}
+@media(max-width:600px){.quick-nav{margin:0 -2px 18px;padding:8px;gap:6px;border-radius:13px}.quick-nav-label{font-size:10px}.quick-nav a{font-size:11px;padding:7px 11px;min-height:34px}header{padding:20px!important}h2{scroll-margin-top:95px}}
+</style></head><body>
 <nav class="hub-return" style="max-width:1100px;margin:0 auto 14px;padding:0 2px"><a href="index.html" style="display:inline-flex;gap:8px;align-items:center;text-decoration:none;font-weight:800;color:#2A6F62">← All subjects & lectures</a></nav>
 <header><div class="eyebrow">OB/GYN • Embryology & Genetics</div><h1>Embryology & Genetics</h1>
 <p class="muted">Complete lecture companion • Dr. Reda Salah Elsherif • Faculty of Medicine, Assiut</p>
@@ -179,4 +203,29 @@ const qs=[
 function renderQuiz(){document.getElementById('quiz').innerHTML=qs.map((q,i)=>'<div class="q"><b>'+(i+1)+'. '+q[0]+'</b>'+q[2].map(a=>'<label><input type="radio" name="q'+i+'" value="'+a+'"> '+a+'</label>').join('')+'<div class="muted" id="exp'+i+'"></div></div>').join('')}
 function grade(){let s=0;qs.forEach((q,i)=>{let v=document.querySelector('input[name=q'+i+']:checked');let ok=v&&v.value===q[1];if(ok)s++;document.getElementById('exp'+i).innerHTML=(ok?'✓ Correct. ':'✗ Correct answer: '+q[1]+'. ')+q[3]});document.getElementById('score').textContent='Your score: '+s+' / '+qs.length}
 renderQuiz();
+</script><script id="lecture-section-navigation">
+(()=>{
+ const header=document.querySelector('header');
+ if(!header||document.querySelector('.quick-nav'))return;
+ const headings=[...document.querySelectorAll('main h2')];
+ if(!headings.length)return;
+ const nav=document.createElement('nav');
+ nav.className='quick-nav';nav.setAttribute('aria-label','Lecture section navigation');
+ const label=document.createElement('span');label.className='quick-nav-label';label.textContent='Jump to';nav.appendChild(label);
+ headings.forEach((heading,i)=>{
+   if(!heading.id)heading.id='lecture-section-'+(i+1);
+   const link=document.createElement('a');link.href='#'+heading.id;
+   link.textContent=heading.textContent.replace(/\\s+/g,' ').trim();
+   link.addEventListener('click',e=>{e.preventDefault();heading.scrollIntoView({behavior:'smooth',block:'start'});history.replaceState(null,'','#'+heading.id);});
+   nav.appendChild(link);
+ });
+ header.insertAdjacentElement('afterend',nav);
+ const links=[...nav.querySelectorAll('a')];
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.hash==='#'+entry.target.id));}});
+  },{rootMargin:'-18% 0px -70% 0px'});
+  headings.forEach(h=>observer.observe(h));
+ }
+})();
 </script></body></html>
