@@ -17,8 +17,34 @@ button.choice{display:block;width:100%;text-align:left;border:1px solid var(--li
 .feedback{padding:12px;border-radius:10px;background:#FBF8F1;margin-top:10px;min-height:42px}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.actions button{border:0;background:var(--teal);color:white;padding:9px 14px;border-radius:22px;font-weight:700;cursor:pointer}.bar{height:8px;background:#EBE3D3;border-radius:20px;overflow:hidden;margin:12px 0}.bar span{display:block;height:100%;background:var(--teal);width:0}
 .mapnode{border-left:4px solid var(--teal);padding:10px 13px;background:#FBF8F1;border-radius:8px;margin:9px 0}
 @media(max-width:600px){header,.panel,.card{padding:16px}.tab{font-size:12px;padding:8px 11px}}
-</style></head>
+</style><style id="warm-ivory-consistent-theme">
+:root{--bg:#FAF5EB;--paper:#fff;--white:#fff;--panel:#fff;--panel2:#FBF8F1;--ink:#2C221E;--text:#2C221E;--text-main:#2C221E;--muted:#665A52;--text-muted:#665A52;--rust:#C85A32;--accent:#2A6F62;--teal:#2A6F62;--gold:#E9CD92;--ochre:#E9CD92;--sage:#C7DCD7;--line:#D9CEBE;--border-hairline:1px solid #D9CEBE;--bg-main:#FAF5EB}
+html{background:#FAF5EB;color-scheme:light}
+body{background:#FAF5EB!important;color:#2C221E!important;font-family:system-ui,-apple-system,'Segoe UI',sans-serif!important;line-height:1.68}
+header{background:#fff!important;color:#2C221E!important;border:1px solid #D9CEBE!important;border-radius:18px 0 18px 0!important;margin-bottom:20px}
+main{color:#2C221E!important}
+h1,h2,h3,h4,strong,b,summary{color:#2C221E}
+h2{color:#2A6F62!important}
+h3{color:#8B512E!important}
+p,li,td,th,label,small{color:inherit}
+p,.muted,.header-desc{color:#665A52!important}
+.card,.panel,.notice,.callout,.stat,.subject,.lecture,details,.section,.flashcard,.question,.case-card{background:#fff!important;color:#2C221E!important;border-color:#D9CEBE!important}
+.callout{background:#FBF8F1!important;border-left:4px solid #E9CD92!important}
+.tab,.tabs button,button{border-color:#D9CEBE}
+.tab,.tabs button{background:#fff;color:#2C221E}
+.tab.active,.tabs button.active,button.active{background:#2A6F62!important;color:#fff!important;border-color:#2A6F62!important}
+a{color:#2A6F62!important}
+table{border-color:#D9CEBE!important;background:#fff!important}
+th{background:#E7F0EC!important;color:#24574F!important}
+td{background:#fff!important;color:#2C221E!important}
+tr:nth-child(even) td{background:#FBF8F1!important}
+input,textarea,select{background:#fff!important;color:#2C221E!important;border:1px solid #D9CEBE!important}
+footer{color:#665A52!important;border-color:#D9CEBE!important}
+img{max-width:100%;height:auto}
+</style>
+</head>
 <body>
+<nav class="hub-return" style="max-width:1100px;margin:0 auto 14px;padding:0 2px"><a href="index.html" style="display:inline-flex;gap:8px;align-items:center;text-decoration:none;font-weight:800;color:#2A6F62">← All subjects & lectures</a></nav>
 <header><div class="eyebrow">Pediatrics · Neonatal Clinical Module</div><h1>Neonatal Endocrine & Respiratory Disorders</h1><p class="muted">Infants of diabetic mothers (IDM), neonatal respiratory distress, RDS, TTN, meconium aspiration and congenital diaphragmatic hernia.</p><div class="bar"><span id="progress"></span></div><small id="progressText" class="muted">0 / 6 sections reviewed</small></header>
 <nav class="tabs" id="tabs">
 <button class="tab active" data-target="idm">1. IDM</button><button class="tab" data-target="approach">2. Respiratory distress</button><button class="tab" data-target="rds">3. RDS</button><button class="tab" data-target="ttn">4. TTN</button><button class="tab" data-target="mas">5. Meconium aspiration</button><button class="tab" data-target="cdh">6. CDH</button><button class="tab" data-target="map">Mind map</button><button class="tab" data-target="cards">Flashcards</button><button class="tab" data-target="quiz">MCQs</button>
