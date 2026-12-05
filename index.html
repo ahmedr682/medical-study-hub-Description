@@ -1,22 +1,117 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Medical Study Hub | Fourth-Year Learning</title><style>
-:root{--bg:#FAF5EB;--paper:#fff;--ink:#2C221E;--muted:#665A52;--rust:#C85A32;--teal:#2A6F62;--ochre:#E9CD92;--line:#D9CEBE}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif}header{background:#fff;border-bottom:1px solid var(--line);padding:42px max(20px,calc((100% - 1120px)/2)) 34px}.eyebrow{font-size:11px;letter-spacing:1.5px;font-weight:800;color:var(--rust);text-transform:uppercase}h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0}header p{max-width:700px;color:var(--muted);margin:0}main{max-width:1120px;margin:auto;padding:28px 20px 64px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px}.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}.stat strong{display:block;font-size:25px;color:var(--teal)}.stat span{font-size:13px;color:var(--muted)}h2{font-size:22px;margin:30px 0 14px}h3{font-size:17px;margin:0 0 5px}.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin-bottom:24px}.subject{border:1px solid var(--line);background:#fff;border-radius:13px;padding:14px;text-align:left;cursor:pointer;color:var(--ink);font:inherit}.subject:hover,.subject.active{border-color:var(--teal);background:#F0F6F2}.subject .symbol{font-size:21px}.subject strong{display:block;margin-top:5px}.subject small{color:var(--muted)}.subject-section{margin:24px 0 30px;scroll-margin-top:15px}.subject-heading{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}.subject-heading .symbol{font-size:25px}.subject-heading p{margin:0;color:var(--muted);font-size:13px}.lecture-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:12px}.lecture{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px;display:flex;flex-direction:column;min-height:150px}.tag{display:inline-block;background:#F7EEE0;color:var(--rust);font-size:11px;font-weight:800;border-radius:99px;padding:3px 9px;margin-bottom:8px;width:max-content}.lecture p{color:var(--muted);font-size:13px;margin:4px 0 14px;flex:1}.open{display:inline-block;color:var(--teal);font-weight:800;text-decoration:none}.open:hover{text-decoration:underline}.note{background:#FBF8F1;border:1px solid var(--line);border-left:4px solid var(--ochre);border-radius:10px;padding:14px 16px;color:var(--muted);margin-top:25px}footer{text-align:center;color:var(--muted);padding:24px;border-top:1px solid var(--line);font-size:13px}[hidden]{display:none!important}@media(max-width:600px){.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}header{padding-top:30px}}
-</style></head><body><header><div class="eyebrow">Fourth-year medical learning workspace</div><h1>Medical Study Hub</h1><p>All your lectures organized by subject. Each lecture has its own page for focused study, revision and clinical learning.</p></header><main>
-<section class="stats"><div class="stat"><strong>6</strong><span>Core subjects</span></div><div class="stat"><strong>11</strong><span>Lecture pages</span></div><div class="stat"><strong>Week 1</strong><span>Current collection</span></div></section>
-<h2>Browse by subject</h2><div class="subjects" id="subjectFilters">
-<button class="subject active" data-filter="all"><span class="symbol">📚</span><strong>All subjects</strong><small>11 lectures</small></button><button class="subject" data-filter="medicine"><span class="symbol">🩺</span><strong>Internal Medicine</strong><small>5 lectures</small></button><button class="subject" data-filter="pediatrics"><span class="symbol">🧸</span><strong>Pediatrics</strong><small>2 lectures</small></button><button class="subject" data-filter="obgyn"><span class="symbol">🤰</span><strong>OB/GYN</strong><small>1 lecture</small></button><button class="subject" data-filter="psychiatry"><span class="symbol">🧠</span><strong>Psychiatry</strong><small>2 lectures</small></button><button class="subject" data-filter="family"><span class="symbol">🏡</span><strong>Family Medicine</strong><small>1 lecture</small></button><button class="subject" data-filter="anesthesia"><span class="symbol">💉</span><strong>Anesthesia</strong><small>Coming soon</small></button></div>
-<section class="subject-section" data-group="medicine"><div class="subject-heading"><span class="symbol">🩺</span><div><h2>Internal Medicine</h2><p>All Internal Medicine lectures in one place</p></div></div><div class="lecture-list">
-<article class="lecture"><span class="tag">Internal Medicine</span><h3>Ascites</h3><p>Clinical approach, causes, assessment and management of ascites.</p><a class="open" href="ascites_lecture.html">Open lecture →</a></article>
-<article class="lecture"><span class="tag">Internal Medicine</span><h3>Nutrition in Chronic Liver Disease</h3><p>Nutritional assessment and dietary principles in chronic liver disease.</p><a class="open" href="nutrition_chronic_liver_disease_lecture.html">Open lecture →</a></article>
-<article class="lecture"><span class="tag">Internal Medicine</span><h3>Portal Hypertension</h3><p>Portal pressure, clinical manifestations, complications and approach.</p><a class="open" href="portal_hypertension_lecture.html">Open lecture →</a></article>
-<article class="lecture"><span class="tag">Internal Medicine · Week 1</span><h3>Diabetes Mellitus: Classification & Diagnosis</h3><p>Types of diabetes, diagnostic criteria, IGT/IFG, metabolic syndrome and monitoring.</p><a class="open" href="diabetes_mellitus_week1.html">Open lecture →</a></article>
-<article class="lecture"><span class="tag">Internal Medicine · Week 1</span><h3>Acute Complications of Diabetes</h3><p>DKA, HONK/HHS and hypoglycemia: mechanisms, presentation and management principles.</p><a class="open" href="diabetes_acute_complications_week1.html">Open lecture →</a></article></div></section>
-<section class="subject-section" data-group="pediatrics"><div class="subject-heading"><span class="symbol">🧸</span><div><h2>Pediatrics</h2><p>Neonatal and pediatric clinical modules</p></div></div><div class="lecture-list">
-<article class="lecture"><span class="tag">Pediatrics</span><h3>Neonatal Birth Injuries, Physical Exam & Fetal Growth</h3><p>Birth trauma, neonatal examination, IUGR and gestational maturity.</p><a class="open" href="neonatal_medical_learning_hub.html">Open lecture →</a></article>
-<article class="lecture"><span class="tag">Pediatrics</span><h3>Neonatal Endocrine & Respiratory Disorders</h3><p>Infant of diabetic mother, RDS, TTN, meconium aspiration and CDH.</p><a class="open" href="neonatal_endocrine_respiratory.html">Open lecture →</a></article></div></section>
-<section class="subject-section" data-group="obgyn"><div class="subject-heading"><span class="symbol">🤰</span><div><h2>Obstetrics & Gynecology</h2><p>Obstetric, gynecological and embryology topics</p></div></div><div class="lecture-list"><article class="lecture"><span class="tag">OB/GYN</span><h3>Embryology & Genetics</h3><p>Embryonic development, sexual differentiation, teratology, chromosomal and Mendelian inheritance.</p><a class="open" href="embryology_genetics.html">Open lecture →</a></article></div></section>
-<section class="subject-section" data-group="psychiatry"><div class="subject-heading"><span class="symbol">🧠</span><div><h2>Psychiatry</h2><p>Psychopathology and psychiatric assessment</p></div></div><div class="lecture-list">
-<article class="lecture"><span class="tag">Psychiatry</span><h3>Signs and Symptoms of Psychiatric Disorders</h3><p>Psychopathology terminology and mental state findings.</p><a class="open" href="psychiatry_signs_symptoms.html">Open lecture →</a></article>
-<article class="lecture"><span class="tag">Psychiatry · Week 1</span><h3>Psychiatric Interview & Mental Status Examination</h3><p>Psychiatric history, MSE, interviewing techniques and case formulation.</p><a class="open" href="psychiatric_interview_week1.html">Open lecture →</a></article></div></section>
-<section class="subject-section" data-group="family"><div class="subject-heading"><span class="symbol">🏡</span><div><h2>Family Medicine</h2><p>Primary care and patient-centred practice</p></div></div><div class="lecture-list"><article class="lecture"><span class="tag">Family Medicine</span><h3>Principles and Concepts in Family Medicine</h3><p>Primary care, family physician functions, communication and counselling.</p><a class="open" href="family_medicine_principles_lecture2.html">Open lecture →</a></article></div></section>
-<section class="subject-section" data-group="anesthesia"><div class="subject-heading"><span class="symbol">💉</span><div><h2>Anesthesia</h2><p>Lecture section prepared for upcoming content</p></div></div><div class="note">No Anesthesia lectures have been added yet.</div></section>
-<div class="note">The neonatal clinical module with interactive mind maps remains in the repository as an alternate version; it is not listed separately to avoid duplicate entries.</div></main><footer>Medical Study Hub · Organized by subject</footer><script>const filters=[...document.querySelectorAll('[data-filter]')],groups=[...document.querySelectorAll('[data-group]')];filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(x=>x.classList.toggle('active',x===btn));const key=btn.dataset.filter;groups.forEach(g=>g.hidden=key!=='all'&&g.dataset.group!==key)}));</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Medical Study Hub | Week 1</title>
+<style>
+:root{--bg:#0b1220;--hero:#0b1220;--card:#121d30;--card2:#17243a;--ink:#edf4ff;--muted:#a8b7cc;--mint:#62d6c2;--line:#263650;--gold:#d3b66d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(135deg,#0b1220 0%,#101b2d 100%);color:var(--ink);font:15px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh}
+header{padding:54px max(22px,calc((100% - 1160px)/2)) 46px;background:#0b1220;border-bottom:1px solid rgba(255,255,255,.07)}
+.eyebrow{font-size:11px;letter-spacing:1.7px;font-weight:800;color:var(--mint);text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.08;letter-spacing:-1.8px;margin:12px 0 14px;color:#edf4ff}
+header p{max-width:760px;color:var(--muted);font-size:18px;margin:0}
+main{max-width:1160px;margin:auto;padding:34px 22px 70px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:36px}
+.stat{background:#121d30;border:1px solid var(--line);border-radius:18px;padding:19px 22px;min-height:112px}
+.stat strong{display:block;font-size:30px;line-height:1.2;color:var(--mint);margin-bottom:8px}
+.stat span{color:var(--muted);font-size:14px}
+h2{font-size:23px;letter-spacing:-.3px;margin:34px 0 17px}
+.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:32px}
+.subject{display:block;width:100%;text-align:left;background:#121d30;border:1px solid var(--line);border-radius:18px;padding:19px;color:var(--ink);font:inherit;cursor:pointer;transition:.18s ease}
+.subject:hover,.subject.active{border-color:#4ab9a7;background:#172640;transform:translateY(-2px)}
+.subject .symbol{font-size:25px;display:block;margin-bottom:10px}
+.subject strong{display:block;font-size:18px;margin-bottom:4px}
+.subject small{color:var(--muted);font-size:13px}
+.subject-section{margin:35px 0 40px;scroll-margin-top:20px}
+.subject-heading{display:flex;align-items:center;gap:13px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:16px}
+.subject-heading .symbol{font-size:27px}
+.subject-heading h2{margin:0;font-size:22px}
+.subject-heading p{margin:1px 0 0;color:var(--muted);font-size:13px}
+.lecture-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.lecture{display:flex;flex-direction:column;min-height:170px;padding:19px;background:#121d30;border:1px solid var(--line);border-radius:17px}
+.tag{display:inline-block;width:max-content;background:#20354a;color:var(--mint);font-size:10px;letter-spacing:.8px;font-weight:800;border-radius:99px;padding:4px 10px;margin-bottom:10px;text-transform:uppercase}
+.lecture h3{font-size:17px;line-height:1.4;margin:0 0 8px;color:#edf4ff}
+.lecture p{font-size:13px;color:var(--muted);margin:0 0 16px;flex:1}
+.open{display:inline-flex;align-items:center;gap:7px;color:var(--mint);font-weight:800;text-decoration:none;width:max-content}
+.open:hover{text-decoration:underline}
+footer{border-top:1px solid var(--line);color:var(--muted);padding:22px;text-align:center;font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:640px){header{padding-top:40px;padding-bottom:34px}.stats{gap:8px}.stat{padding:13px 12px;min-height:95px}.stat strong{font-size:25px}.stat span{font-size:12px}.subjects{grid-template-columns:repeat(2,minmax(0,1fr))}.subject{padding:14px}.subject strong{font-size:15px}.subject small{font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Your Week 1 medical learning workspace</div>
+  <h1>Medical Study Hub</h1>
+  <p>One organized place for the lectures included in your Week 1 handout.</p>
+</header>
+<main>
+  <section class="stats" aria-label="Library summary">
+    <div class="stat"><strong>5</strong><span>Subjects</span></div>
+    <div class="stat"><strong>8</strong><span>Lectures in this handout</span></div>
+    <div class="stat"><strong>Week 1</strong><span>Lecture collection</span></div>
+  </section>
+
+  <h2>Browse subjects</h2>
+  <nav class="subjects" aria-label="Filter by subject">
+    <button class="subject active" data-filter="all" type="button"><span class="symbol">📚</span><strong>All lectures</strong><small>View the complete handout</small></button>
+    <button class="subject" data-filter="obgyn" type="button"><span class="symbol">🤰</span><strong>OB/GYN</strong><small>Embryology and genetics</small></button>
+    <button class="subject" data-filter="pediatrics" type="button"><span class="symbol">🧸</span><strong>Pediatrics</strong><small>Newborn and neonatal care</small></button>
+    <button class="subject" data-filter="medicine" type="button"><span class="symbol">❤️</span><strong>Internal Medicine</strong><small>Diabetes mellitus</small></button>
+    <button class="subject" data-filter="psychiatry" type="button"><span class="symbol">🧠</span><strong>Psychiatry</strong><small>Symptoms and interview</small></button>
+    <button class="subject" data-filter="family" type="button"><span class="symbol">🏡</span><strong>Family Medicine</strong><small>Principles and concepts</small></button>
+  </nav>
+
+  <section class="subject-section" data-group="obgyn">
+    <div class="subject-heading"><span class="symbol">🤰</span><div><h2>Obstetrics &amp; Gynecology</h2><p>1 lecture</p></div></div>
+    <div class="lecture-list">
+      <article class="lecture"><span class="tag">OB/GYN • Week 1</span><h3>Embryology &amp; Genetics</h3><p>Embryonic and fetal development, teratology, perinatal terminology, genetic disorders, and female reproductive anatomy.</p><a class="open" href="embryology_genetics.html">Open lecture <span>→</span></a></article>
+    </div>
+  </section>
+
+  <section class="subject-section" data-group="pediatrics">
+    <div class="subject-heading"><span class="symbol">🧸</span><div><h2>Pediatrics</h2><p>2 lectures</p></div></div>
+    <div class="lecture-list">
+      <article class="lecture"><span class="tag">Pediatrics • Week 1</span><h3>The Newborn Infant: Birth Injuries, Physical Examination &amp; Fetal Growth</h3><p>Birth injuries, newborn examination findings, IUGR, gestational age, and prematurity.</p><a class="open" href="neonatal_medical_learning_hub.html">Open lecture <span>→</span></a></article>
+      <article class="lecture"><span class="tag">Pediatrics • Week 1</span><h3>Neonatal Endocrine &amp; Respiratory Disorders</h3><p>Infants of diabetic mothers and common neonatal respiratory disorders.</p><a class="open" href="neonatal_endocrine_respiratory.html">Open lecture <span>→</span></a></article>
+    </div>
+  </section>
+
+  <section class="subject-section" data-group="medicine">
+    <div class="subject-heading"><span class="symbol">❤️</span><div><h2>Internal Medicine</h2><p>2 lectures</p></div></div>
+    <div class="lecture-list">
+      <article class="lecture"><span class="tag">Internal Medicine • Week 1</span><h3>Diabetes Mellitus: Classification &amp; Diagnosis</h3><p>Categories and causes of diabetes, diagnosis, and monitoring glucose control.</p><a class="open" href="diabetes_mellitus_week1.html">Open lecture <span>→</span></a></article>
+      <article class="lecture"><span class="tag">Internal Medicine • Week 1</span><h3>Acute Complications of Diabetes</h3><p>Diabetic ketoacidosis, hyperosmolar nonketotic coma, and hypoglycemia.</p><a class="open" href="diabetes_acute_complications_week1.html">Open lecture <span>→</span></a></article>
+    </div>
+  </section>
+
+  <section class="subject-section" data-group="psychiatry">
+    <div class="subject-heading"><span class="symbol">🧠</span><div><h2>Psychiatry</h2><p>2 lectures</p></div></div>
+    <div class="lecture-list">
+      <article class="lecture"><span class="tag">Psychiatry • Week 1</span><h3>Signs &amp; Symptoms of Psychiatric Disorders</h3><p>Disorders of appearance, motor functions, perception, thinking, mood, memory, and other mental functions.</p><a class="open" href="psychiatry_signs_symptoms.html">Open lecture <span>→</span></a></article>
+      <article class="lecture"><span class="tag">Psychiatry • Week 1</span><h3>Psychiatric Interview &amp; Mental Status Examination</h3><p>Psychiatric history, MSE, interviewing techniques, and case formulation.</p><a class="open" href="psychiatric_interview_week1.html">Open lecture <span>→</span></a></article>
+    </div>
+  </section>
+
+  <section class="subject-section" data-group="family">
+    <div class="subject-heading"><span class="symbol">🏡</span><div><h2>Family Medicine</h2><p>1 lecture</p></div></div>
+    <div class="lecture-list">
+      <article class="lecture"><span class="tag">Family Medicine • Week 1</span><h3>Principles &amp; Concepts in Family Medicine</h3><p>Family medicine, primary care, the family physician, patient-centered care, and communication with special patients.</p><a class="open" href="family_medicine_principles_lecture2.html">Open lecture <span>→</span></a></article>
+    </div>
+  </section>
+</main>
+<footer>Medical Study Hub • Week 1 Handout</footer>
+<script>
+const filters=[...document.querySelectorAll('[data-filter]')];
+const groups=[...document.querySelectorAll('[data-group]')];
+filters.forEach(btn=>btn.addEventListener('click',()=>{
+  filters.forEach(x=>x.classList.toggle('active',x===btn));
+  const key=btn.dataset.filter;
+  groups.forEach(g=>g.hidden=key!=='all'&&g.dataset.group!==key);
+}));
+</script>
+</body>
+</html>
